@@ -95,7 +95,7 @@ class MainActivity : Activity() {
 
         counter = TextView(this)
         counter.textSize = 65f
-        counter.textColor = gold
+        counter.setTextColor(gold)
         counter.typeface = Typeface.DEFAULT_BOLD
         counter.gravity = Gravity.CENTER
         card.addView(counter)
